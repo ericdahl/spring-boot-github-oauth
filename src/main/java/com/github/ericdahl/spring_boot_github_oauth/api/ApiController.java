@@ -12,7 +12,7 @@ import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.*;
 import org.springframework.web.util.UriComponentsBuilder;
 
-import javax.servlet.http.HttpSession;
+import jakarta.servlet.http.HttpSession;
 import java.net.URISyntaxException;
 import java.security.SecureRandom;
 import java.util.List;
@@ -27,7 +27,7 @@ public class ApiController {
     private final AccessTokenService accessTokenService;
     private final UserService userService;
 
-    private final UriComponentsBuilder builder = UriComponentsBuilder.fromHttpUrl("https://github.com/login/oauth/authorize");
+    private final UriComponentsBuilder builder = UriComponentsBuilder.fromUriString("https://github.com/login/oauth/authorize");
 
 
     @Autowired
